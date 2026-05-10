@@ -1,5 +1,5 @@
 # ================================
-# app.py (Life Insurance Predictor - Premium UI Final)
+# app.py (Life Insurance Predictor)
 # ================================
 
 import streamlit as st
@@ -139,30 +139,23 @@ label {
     font-weight: 700 !important;
 }
 
-/* Input Fields */
-div[data-baseweb="input"],
-div[data-baseweb="select"] {
-    border-radius: 16px !important;
-    background: rgba(255,255,255,0.08) !important;
-    transition: all 0.3s ease-in-out !important;
-    border: 1px solid rgba(255,255,255,0.08) !important;
+/* Input Hover Cards */
+div[data-testid="stNumberInput"],
+div[data-testid="stSelectbox"] {
+    background: rgba(255,255,255,0.08);
+    padding: 10px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+    margin-bottom: 12px;
 }
 
-/* Hover Effect */
-div[data-baseweb="input"]:hover,
-div[data-baseweb="select"]:hover {
+div[data-testid="stNumberInput"]:hover,
+div[data-testid="stSelectbox"]:hover {
     transform: translateY(-3px);
-    border: 1px solid #38bdf8 !important;
-    box-shadow: 0 0 15px rgba(56,189,248,0.35);
-    background: rgba(255,255,255,0.12) !important;
+    box-shadow: 0 6px 18px rgba(0,201,255,0.25);
 }
 
-/* Focus Effect */
-div[data-baseweb="input"]:focus-within,
-div[data-baseweb="select"]:focus-within {
-    border: 1px solid #22c55e !important;
-    box-shadow: 0 0 18px rgba(34,197,94,0.35);
-}
+
 
 /* Predict Button */
 div.stButton {
